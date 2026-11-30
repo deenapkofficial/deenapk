@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="h_ground" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#153019" stop-opacity="0.18"/>
+      <stop offset="65%" stop-color="#153019" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#153019" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="h_white3d" x1="15%" y1="10%" x2="88%" y2="92%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="56%" stop-color="#F7F8F7"/>
+      <stop offset="85%" stop-color="#E4E7E5"/>
+      <stop offset="100%" stop-color="#CFD4D1"/>
+    </linearGradient>
+    <linearGradient id="h_white3d_shade" x1="10%" y1="10%" x2="90%" y2="95%">
+      <stop offset="0%" stop-color="#F2F4F3"/>
+      <stop offset="58%" stop-color="#DCE0DE"/>
+      <stop offset="100%" stop-color="#C2C8C5"/>
+    </linearGradient>
+    <radialGradient id="h_sphere3d" cx="32%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="52%" stop-color="#F6F8F7"/>
+      <stop offset="82%" stop-color="#DEE2E0"/>
+      <stop offset="100%" stop-color="#C0C6C3"/>
+    </radialGradient>
+    <radialGradient id="h_concave3d" cx="62%" cy="68%" r="75%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#EEF1EF"/>
+      <stop offset="100%" stop-color="#D4D9D6"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="32" cy="56" rx="18" ry="3.2" fill="url(#h_ground)"/>
+  <g stroke="#153019" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="18" y="10.5" width="30.5" height="41.5" rx="3.2" fill="url(#h_white3d_shade)"/>
+    <path d="M 17 45.5 L 46.5 45.5 C 47.5 45.5 48 46.5 48 47.5 L 48 50 C 48 51 47 51.5 46 51.5 L 18 51.5 C 16 51.5 15 50 15 48 Z" fill="url(#h_concave3d)"/>
+    <line x1="18.5" y1="47.5" x2="46" y2="47.5" fill="none" stroke-width="0.55"/>
+    <line x1="18.5" y1="49.5" x2="46" y2="49.5" fill="none" stroke-width="0.55"/>
+    <path d="M 36.5 50.5 L 40.5 50.5 L 40.5 56.5 L 38.5 54.5 L 36.5 56.5 Z" fill="url(#h_white3d)"/>
+    <rect x="15" y="8" width="32" height="39.5" rx="3.2" fill="url(#h_white3d)"/>
+    <path d="M 18.2 8 L 21.5 8 L 21.5 47.5 L 18.2 47.5 C 16.4 47.5 15 46 15 44.2 L 15 11.2 C 15 9.4 16.4 8 18.2 8 Z" fill="url(#h_white3d_shade)"/>
+    <rect x="15" y="13.5" width="6.5" height="1.8" rx="0.9" fill="url(#h_white3d)" stroke-width="0.7"/>
+    <rect x="15" y="26.5" width="6.5" height="1.8" rx="0.9" fill="url(#h_white3d)" stroke-width="0.7"/>
+    <rect x="15" y="39.5" width="6.5" height="1.8" rx="0.9" fill="url(#h_white3d)" stroke-width="0.7"/>
+    <rect x="24" y="11.8" width="20" height="31.8" rx="2" fill="url(#h_concave3d)" stroke-width="0.7"/>
+    <g transform="translate(34, 27.7)">
+      <circle cx="0" cy="0" r="7" fill="url(#h_white3d)" stroke-width="0.7"/>
+      <rect x="-4.2" y="-4.2" width="8.4" height="8.4" rx="0.8" fill="url(#h_white3d_shade)" stroke-width="0.65"/>
+      <rect x="-4.2" y="-4.2" width="8.4" height="8.4" rx="0.8" fill="url(#h_white3d)" transform="rotate(45)" stroke-width="0.65"/>
+      <circle cx="0" cy="0" r="2.1" fill="url(#h_sphere3d)" stroke-width="0.65"/>
+    </g>
+    <rect x="28.2" y="15" width="11.6" height="2.4" rx="1.2" fill="url(#h_white3d)" stroke-width="0.65"/>
+    <rect x="29.2" y="38.2" width="9.6" height="2.1" rx="1.05" fill="url(#h_white3d)" stroke-width="0.65"/>
+  </g>
+</svg>

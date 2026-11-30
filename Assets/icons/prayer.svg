@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="p_ground" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#153019" stop-opacity="0.18"/>
+      <stop offset="65%" stop-color="#153019" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#153019" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="p_white3d" x1="15%" y1="10%" x2="88%" y2="92%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="56%" stop-color="#F7F8F7"/>
+      <stop offset="85%" stop-color="#E4E7E5"/>
+      <stop offset="100%" stop-color="#CFD4D1"/>
+    </linearGradient>
+    <linearGradient id="p_white3d_shade" x1="10%" y1="10%" x2="90%" y2="95%">
+      <stop offset="0%" stop-color="#F2F4F3"/>
+      <stop offset="58%" stop-color="#DCE0DE"/>
+      <stop offset="100%" stop-color="#C2C8C5"/>
+    </linearGradient>
+    <radialGradient id="p_sphere3d" cx="32%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="52%" stop-color="#F6F8F7"/>
+      <stop offset="82%" stop-color="#DEE2E0"/>
+      <stop offset="100%" stop-color="#C0C6C3"/>
+    </radialGradient>
+    <radialGradient id="p_concave3d" cx="62%" cy="68%" r="75%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#EEF1EF"/>
+      <stop offset="100%" stop-color="#D4D9D6"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="32" cy="56" rx="18" ry="3.2" fill="url(#p_ground)"/>
+  <g stroke="#153019" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Compact Proportional 3D Arch matching Hadith & Qibla height (y: 9 to 52.5, x: 13 to 51) -->
+    <path d="M 16 49.5 L 16 28.5 C 16 18 23.8 12.2 32 9.2 C 40.2 12.2 48 18 48 28.5 L 48 49.5 Z" fill="url(#p_white3d)"/>
+    <path d="M 19 48.2 L 19 29.2 C 19 20.5 25.4 15.5 32 13 C 38.6 15.5 45 20.5 45 29.2 L 45 48.2 Z" fill="url(#p_concave3d)" stroke-width="0.7"/>
+    <!-- 3D Mat Base -->
+    <path d="M 14 48.2 L 50 48.2 C 51 48.2 51.8 49 51.8 50 C 51.8 51 51 51.8 50 51.8 L 14 51.8 C 13 51.8 12.2 51 12.2 50 C 12.2 49 13 48.2 14 48.2 Z" fill="url(#p_white3d_shade)"/>
+    <!-- 3D Kneeling Worshipper -->
+    <circle cx="28.2" cy="22" r="4.1" fill="url(#p_sphere3d)"/>
+    <path d="M 24.3 21.1 C 24.8 18.1 30.8 17.6 32.1 20.3 C 29.6 19.7 26.5 20.1 24.3 21.1 Z" fill="url(#p_white3d_shade)" stroke-width="0.7"/>
+    <path d="M 25 26.2 C 27.8 25.8 30.3 27.2 31.5 30 L 34.3 35.6 L 41.2 39.2 C 43.2 40.2 44 42.3 43.1 44.3 C 42.3 46 40.2 46.6 37.5 46.6 L 25.5 46.6 C 22.2 46.6 20.6 44 21 40.3 L 21.8 31.2 C 22.2 28.2 23.4 26.6 25 26.2 Z" fill="url(#p_white3d)"/>
+    <path d="M 27.1 29.6 C 28.2 29.2 29.4 30 29.9 31.3 L 32 36.7 L 38.9 40 C 39.8 40.4 40.1 41.3 39.7 42.1 C 39.3 42.7 38.4 42.7 37.6 42.3 L 29.9 38.4 L 26.6 31.6 C 26.2 30.8 26.5 30 27.1 29.6 Z" fill="url(#p_sphere3d)" stroke-width="0.7"/>
+    <!-- Crescent -->
+    <path d="M 39 17.2 A 2.6 2.6 0 1 0 41.5 20.8 A 2 2 0 1 1 39 17.2 Z" fill="url(#p_sphere3d)" stroke-width="0.7"/>
+  </g>
+</svg>

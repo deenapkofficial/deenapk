@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeenAPK - Islam360 App Download Guide</title>
+<link rel="icon" href="Assets/logo/kaaba-logo.png">
+<meta name="description" content="Download Islam360 App - Quran, Hadith, Qibla, Prayer Times. Free download for Android and iPhone from Play Store and App Store.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{background:#faf8e4;font-family:'Inter',sans-serif;color:#1A2E1A;padding:0}
+
+.wrap{max-width:1160px;margin:18px auto;background:#C7E9D6;border-radius:28px;overflow:hidden}
+
+header{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 34px}
+
+.logo{display:flex;align-items:center;gap:12px;font-family:'Playfair Display',serif;font-weight:800;font-size:34px;color:#1A2E1A;}
+.logo-icon{position:relative;display:inline-block;padding-bottom:8px;line-height:0}
+.logo-icon::after{content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:90%;height:7px;background:radial-gradient(ellipse at center,rgba(0,0,0,.30) 0%,rgba(0,0,0,.12) 40%,transparent 70%);border-radius:50%;filter:blur(1px)}
+.logo img{width:54px;height:54px;object-fit:contain;display:block}
+
+nav{display:flex;gap:30px;font-weight:600;font-size:15px}
+nav a{color:#1A2E1A;text-decoration:none}
+
+.menu-btn{display:none;background:#1A2E1A;color:#fff;border:none;font-size:22px;padding:8px 12px;border-radius:8px;cursor:pointer}
+
+
+
+
+
+.hero{display:flex;align-items:center;justify-content:space-between;gap:36px;padding:8px 34px 36px}
+.hero-left{flex:1}
+.hero h1{font-family:'Playfair Display',serif;font-size:52px;line-height:1.05;color:#1A2E1A;margin-bottom:12px}
+.hero .sub{color:#C9A227;font-weight:700;font-size:18px;margin-bottom:20px}
+.sub2{color:#1A2E1A;font-weight:700;font-size:21px}
+.hero-btns{display:flex;gap:16px;flex-wrap:wrap;padding-bottom:24px}
+
+.btn-a,.btn-b{display:flex;align-items:center;gap:14px;padding:16px 28px 16px 24px;border-radius:14px;text-decoration:none;min-width:235px}
+.btn-a{background:#1A2E1A;color:#fff;box-shadow:0 0 0 #0A1A0A;transition:all .2s ease;position:relative;border:1px solid #C9A227}
+.btn-b{background:#C9A227;color:#1A2E1A;box-shadow:0 0 0 #8A6D15;transition:all .2s ease;position:relative;border:1px solid #1A2E1A}
+.btn-a:hover,.btn-b:hover{transform:translateY(-3px);box-shadow:0 0px 0 #0A1A0A,0 24px 36px rgba(0,0,0,.1),0 3px 1px rgba(0,0,0,.14)}
+.btn-b:hover{box-shadow:0 0px 0 #8A6D15,0 24px 36px rgba(0,0,0,.1),0 3px 1px rgba(0,0,0,.14)}
+.btn-a:active,.btn-b:active{transform:translateY(5px);box-shadow:0 2px 0 rgba(0,0,0,.20),0 6px 12px rgba(0,0,0,.20)}
+.btn-a img{width:38px;height:38px;display:block}
+.btn-b img{width:38px;height:38px;display:block}
+.btn-a span,.btn-b span{display:flex;flex-direction:column;line-height:1.15}
+.btn-a b,.btn-b b{font-size:22px;font-weight:800}
+.btn-a small,.btn-b small{font-size:13px;font-weight:500;opacity:.88}
+
+.hero-note{font-size:13px;font-weight:600;margin-top:16px;text-align:center;max-width:486px}
+.hero-note2{font-size:13px;font-weight:600;margin-top:8px;text-align:center;max-width:486px}
+.hero-note2 a{color:#1A2E1A}
+.features-more{font-size:13px;color:#6B7A6B;margin-top:20px;text-align:center}
+.hero-right{flex:0 0 300px;background:transparent;border:none;box-shadow:none;padding:0}
+
+
+
+.btn-a::after,.btn-b::after{content:"";position:absolute;left:50%;bottom:-18px;transform:translateX(-50%);width:75%;height:10px;background:radial-gradient(ellipse at center,rgba(0,0,0,.35) 0%,rgba(0,0,0,.15) 40%,transparent 70%);border-radius:50%;filter:blur(1px);transition:all .2s ease}
+.btn-a:active::after,.btn-b:active::after{transform:translateX(-50%) translateY(-5px) scale(1.15,1.3)}
+
+
+
+.phone-wrap{position:relative;width:300px;max-width:100%;margin-bottom:18px}
+.phone-wrap::after{content:"";position:absolute;left:50%;bottom:-18px;transform:translateX(-50%);width:80%;height:14px;background:radial-gradient(ellipse at center,rgba(0,0,0,.35) 0%,rgba(0,0,0,.15) 40%,transparent 70%);border-radius:50%;filter:blur(2px)}
+.phone-wrap > img{width:100%;display:block}
+.phone-screen{position:absolute;top:12px;left:12px;right:12px;bottom:12px;border-radius:44px;overflow:hidden;background:#fff}
+.slide{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;opacity:0;transition:opacity .6s ease;text-align:center;padding:20px 18px;background:#fff;overflow:hidden}
+.slide.active{opacity:1}
+.slide img{width:62px;height:62px;object-fit:contain;flex-shrink:0}
+.slide h3{font-size:22px;color:#1A2E1A;margin:0;font-family:'Playfair Display',serif}
+.slide p{font-size:13px;color:#6B7A6B;margin:0}
+
+
+
+.arabic{font-size:20px;line-height:1.8;color:#1A2E1A;direction:rtl;margin:5px 0}
+.urdu{font-size:13px;line-height:1.6;color:#1A2E1A;direction:rtl;margin:2px 0}
+.english{font-size:12px;line-height:1.5;color:#6B7A6B;margin:2px 0}
+
+
+
+.features{background:#faf8e4;padding:60px 20px;text-align:center}
+.features-title{font-size:32px;color:#1A2E1A;font-family:'Playfair Display',serif;margin:0 0 10px 0}
+.features-sub{font-size:15px;color:#6B7A6B;margin:0 0 35px 0}
+.features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1100px;margin:0 auto}
+.feature-card{background:#fff;border:1.5px solid #C9A227;border-radius:18px;padding:28px 20px;box-shadow:0 10px 25px rgba(0,0,0,0.08);transition:transform .3s ease}
+.feature-card:hover{transform:translateY(-5px)}
+.feature-card img{width:72px;height:72px;margin-bottom:14px;object-fit:contain}
+.feature-card h3{font-size:19px;color:#1A2E1A;margin:0 0 8px 0;font-family:'Playfair Display',serif}
+.feature-card p{font-size:14px;color:#6B7A6B;line-height:1.6;margin:0}
+
+
+
+.app-info{background:#faf8e4;padding:0 20px 60px 20px}
+.app-info-box{background:#C7E9D6;border:1.5px solid #C9A227;border-radius:24px;padding:40px 30px;max-width:1100px;margin:0 auto;text-align:center}
+.app-info-title{font-size:30px;color:#1A2E1A;font-family:'Playfair Display',serif;margin:0 0 8px 0}
+.app-info-sub{font-size:15px;color:#6B7A6B;margin:0 0 30px 0}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;text-align:left}
+.info-item{background:#fff;border:1.5px solid #C9A227;border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:4px}
+.info-item span{font-size:13px;color:#6B7A6B}
+.info-item b{font-size:16px;color:#1A2E1A}
+
+
+
+.faq{background:#faf8e4;padding:0 20px 60px 20px;max-width:800px;margin:0 auto;text-align:center}
+.faq-title{font-size:30px;color:#1A2E1A;font-family:'Playfair Display',serif;margin:0 0 8px 0}
+.faq-sub{font-size:15px;color:#6B7A6B;margin:0 0 30px 0}
+.faq-item{background:#fff;border:1.5px solid #C9A227;border-radius:14px;margin-bottom:12px;text-align:left;overflow:hidden}
+.faq-question{padding:18px 20px;font-size:16px;font-weight:600;color:#1A2E1A;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.faq-question span{font-size:22px;color:#C9A227}
+.faq-answer{display:none;padding:0 20px 18px 20px;font-size:14px;color:#6B7A6B;line-height:1.6}
+.faq-item.open .faq-answer{display:block}
+.faq-item.open .faq-question span{transform:rotate(45deg);display:inline-block}
+
+
+
+.footer{background:#1A2E1A;color:#fff;padding:30px 0 15px 0;border-top:3px solid #C9A227;width:100%;box-sizing:border-box;margin:0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 0.8fr 1.2fr 1fr;gap:36px;align-items:start;max-width:1160px;margin:0 auto;padding:0;box-sizing:border-box}
+.footer-logo{display:flex;align-items:center;gap:10px;font-size:22px;font-family:'Playfair Display',serif;margin-bottom:12px}
+.footer-logo img{width:38px;height:38px;border-radius:0;background:transparent}
+.footer-col p{font-size:14px;color:#D6EEDD;line-height:1.6;margin:0 0 10px 0}
+.footer-col h4{font-size:17px;margin:0 0 15px 0;color:#fff}
+.footer-col a{display:block;color:#D6EEDD;text-decoration:none;font-size:14px;margin-bottom:10px}
+.footer-col a:hover{color:#C9A227}
+.footer-badges a{margin:0;display:inline-block}
+.footer-badges{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.footer-badges img{height:40px;width:150px;object-fit:contain;display:block}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.2);margin:20px auto 0 auto;padding:12px 0 0 0;text-align:center;font-size:13px;color:#D6EEDD;max-width:1160px;box-sizing:border-box}
+
+
+
+@media (max-width:820px){
+  header{padding:12px 18px;height:auto;flex-wrap:wrap}
+    .menu-btn{display:block}
+  nav{display:none}
+  nav.show{display:flex;flex-direction:column;gap:14px;width:100%;padding:14px 0 0 0}
+  .hero{flex-direction:column;text-align:center;padding:20px}
+  .hero-left{text-align:center}
+  .hero-btns{justify-content:center}
+  .hero-right{flex:none}
+  .features-grid{grid-template-columns:repeat(2,1fr)}
+  .info-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr;gap:25px;padding:0 18px}
+  .footer-bottom{padding:12px 18px 0 18px}
+}
+@media (max-width:500px){
+  .hero h1{font-size:36px}
+  .features-grid{grid-template-columns:1fr}
+  .info-grid{grid-template-columns:1fr}
+  .hero-btns{flex-direction:column;align-items:center;gap:30px}
+  .btn-a,.btn-b{min-width:235px}
+  .faq{padding:0 15px 50px 15px}
+  
+}
+
+
+
+</style>
+</head>
+<body>
+
+
+<div class="wrap">
+
+<header>
+    <div class="logo"><span class="logo-icon"><img src="Assets/logo/kaaba-logo.png" alt="Kaaba"></span>DeenAPK</div>
+  <button class="menu-btn" onclick="document.querySelector('nav').classList.toggle('show')">☰</button>
+  <nav id="nav"><a href="#" onclick="document.getElementById('nav').classList.remove('show')">Home</a>
+    <a href="#download" onclick="document.getElementById('nav').classList.remove('show')">Download</a>
+    <a href="#features" onclick="document.getElementById('nav').classList.remove('show')">Features</a>
+    <a href="#faq" onclick="document.getElementById('nav').classList.remove('show')">FAQ</a>
+    <a href="#contact" onclick="document.getElementById('nav').classList.remove('show')">Contact</a></nav>
+  
+</header>
+
+
+<section class="hero">
+  <div class="hero-left">
+    <h1>Islam360 App<br>Download Guide</h1>
+    <div class="sub">World's First Quran & Hadith Searchable App<br><span class="sub2">Quran • Hadith • Qibla • Prayer Times</span></div>
+    <div class="hero-btns">
+      <a href="https://play.google.com/store/apps/details?id=com.islam360" target="_blank" rel="noopener" class="btn-a"><img src="Assets/icons/android-icon.svg" alt="Android"><span><b>Android</b><small>Get it on Play Store</small></span></a>
+      <a href="https://apps.apple.com/us/app/islam360-quran-hadith-qibla/id1006098149" target="_blank" rel="noopener" class="btn-b"><img src="Assets/icons/apple-icon.svg" alt="iPhone"><span><b>iPhone</b><small>Download for iOS</small></span></a>
+    </div>
+    <p class="hero-note">Free Download • Ads Supported • Premium Available</p>
+    <p class="hero-note2">Huawei users: Download via official Islam360 website - <a href="https://theislam360.com/features" target="_blank" rel="noopener">theislam360.com</a></p>
+  </div>
+
+<div class="hero-right">
+  <div class="phone-wrap">
+    <img src="Assets/Images/phone.svg" alt="Islam360 App Mobile">
+    <div class="phone-screen">
+      <div class="slide active">
+        <img src="Assets/icons/quran.svg" alt="Quran">
+        <p class="arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <p class="arabic">حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ</p>
+        <p class="urdu">ہمیں اللہ کافی ہے اور وہ بہترین کارساز ہے۔</p>
+        <p class="english">Allah is sufficient for us, and He is the best Disposer of affairs.</p>
+        <h3>Quran</h3>
+        <p>Read with Translation</p>
+      </div>
+      <div class="slide">
+        <img src="Assets/icons/hadith.svg" alt="Hadith">
+        <p class="arabic">إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ</p>
+        <p class="urdu">اعمال کا دارومدار نیتوں پر ہے</p>
+        <p class="english">Actions are judged according to intentions</p>
+        <p class="english">Source: Sahih al-Bukhari & Sahih Muslim</p>
+
+        <h3>Hadith</h3>
+        <p>Authentic Books</p>
+      </div>
+      <div class="slide">
+        <img src="Assets/icons/dua.png" alt="Dua">
+        <p class="arabic">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</p>
+        <p class="urdu">اے ہمارے رب! ہمیں دنیا میں بھی بھلائی دے اور آخرت میں بھی بھلائی دے، اور ہمیں آگ کے عذاب سے بچا۔</p>
+        <p class="english">Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire.</p>
+        <h3>Dua</h3>
+        <p>Daily Supplications</p>
+      </div>
+      <div class="slide">
+        <img src="Assets/icons/tasbeeh.svg" alt="Tasbeeh">
+        <p class="arabic">سُبْحَانَ اللّٰهِ وَبِحَمْدِهِ</p>
+        <p class="urdu">اللہ پاک ہے اپنی حمد کے ساتھ</p>
+        <p class="english">Glory be to Allah and praise is due to Him</p>
+        <h3>Tasbeeh</h3>
+        <p>Digital Counter</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+</section>
+
+</div>
+
+
+
+<section class="features" id="features">
+  <h2 class="features-title">Everything You Need in One App</h2>
+  <p class="features-sub">Quran, Hadith, Prayer Times and more - trusted by millions of users. Check ratings on Play Store and App Store.</p>
+
+  <div class="features-grid">
+
+    <div class="feature-card">
+      <img src="Assets/icons/quran.svg" alt="Quran">
+      <h3>Quran</h3>
+      <p>Read full Quran with 21+ translations, 16+ tafseer and audio recitation. Search by word, root and topic.</p>
+    </div>
+
+    <div class="feature-card">
+      <img src="Assets/icons/hadith.svg" alt="Hadith">
+      <h3>Hadith</h3>
+      <p>7 Primary + 2 Secondary books - Sahih Bukhari, Sahih Muslim and more. Search by word and topic.</p>
+    </div>
+
+    <div class="feature-card">
+      <img src="Assets/icons/prayer.svg" alt="Prayer Times">
+      <h3>Prayer Times</h3>
+      <p>Accurate prayer times with Azan alerts for your city.</p>
+    </div>
+
+    <div class="feature-card">
+      <img src="Assets/icons/qibla.svg" alt="Qibla">
+      <h3>Qibla Direction</h3>
+      <p>Find Qibla direction with compass, anywhere in the world.</p>
+    </div>
+
+    <div class="feature-card">
+      <img src="Assets/icons/dua.png" alt="Dua">
+      <h3>Daily Dua</h3>
+      <p>Daily supplications for morning, evening and every occasion.</p>
+    </div>
+
+    <div class="feature-card">
+      <img src="Assets/icons/tasbeeh.svg" alt="Tasbeeh">
+      <h3>Tasbeeh Counter</h3>
+      <p>Digital Tasbeeh counter to count your Dhikr easily.</p>
+    </div>
+
+  </div>
+  <p class="features-more">Also includes: 99 Names, Islamic Date, Qaida, Learn Quran, Voice Search & More.</p>
+</section>
+
+
+
+<section class="app-info" id="download">
+  <div class="app-info-box">
+    <h2 class="app-info-title">Islam360 App Information</h2>
+    <p class="app-info-sub">Complete details before you download the app.</p>
+
+    <div class="info-grid">
+      <div class="info-item">
+        <span>App Name</span>
+        <b>Islam360</b>
+      </div>
+      <div class="info-item">
+        <span>Latest Version</span>
+        <b>Check on Store</b>
+      </div>
+      <div class="info-item">
+        <span>Developer</span>
+        <b>Islam360 Foundation Trust</b>
+      </div>
+      <div class="info-item">
+        <span>Category</span>
+        <b>Lifestyle / Islamic</b>
+      </div>
+      <div class="info-item">
+        <span>Requires Android / iOS</span>
+        <b>Android 8.0+ / iOS 14.0+</b>
+      </div>
+      <div class="info-item">
+        <span>Price</span>
+        <b>Free • In-App Purchases</b>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="faq" id="faq">
+  <h2 class="faq-title">Frequently Asked Questions</h2>
+  <p class="faq-sub">Answers to the most common questions about Islam360.</p>
+
+  <div class="faq-item">
+    <div class="faq-question">Is Islam360 App Free? <span>+</span></div>
+    <div class="faq-answer">Yes, Islam360 is free to download and use. Basic features are free. Optional Premium packages - Monthly, Yearly and Lifetime - are available to remove ads.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">How to Download Islam360 App? <span>+</span></div>
+    <div class="faq-answer">For Android, click the Android button above. It will open Islam360 on Google Play Store. Tap Install, then Open. For iPhone, click the iPhone button above. It will open Islam360 on App Store. Tap Get, then Open.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">Is Islam360 App Safe? <span>+</span></div>
+    <div class="faq-answer">Yes, it is safe when you download it from the official source. Always check the developer name on Play Store is Islam360 Foundation Trust, and on App Store seller is Zahid Hussain.</div>
+</div>
+
+  <div class="faq-item">
+    <div class="faq-question">Does Islam360 Work Offline? <span>+</span></div>
+    <div class="faq-answer">Yes, after downloading content once, you can read Quran, Hadith and Duas offline. Prayer Times and Qibla need internet / location for accuracy.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">Does Islam360 Support Urdu? <span>+</span></div>
+    <div class="faq-answer">Yes, Quran translations and tafsir are available in English, Urdu, Hindi and Roman Urdu. App interface is available in English and Urdu.</div>
+  </div>
+
+</section>
+
+
+
+<footer class="footer" id="contact">
+  <div class="footer-grid">
+
+    <div class="footer-col">
+      <div class="footer-logo"><img src="Assets/logo/kaaba-logo.png" alt="DeenAPK"> <b>DeenAPK</b></div>
+      <p>Your trusted guide to download Islam360 App for Android and iPhone. Free to download, safe and easy.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="#">Home</a>
+      <a href="#features">Features</a>
+      <a href="#download">Download</a>
+      <a href="#faq">FAQ</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=deenapkofficial@gmail.com&su=Question about Islam360 App&body=Assalam-o-Alaikum,%0A%0A" target="_blank" rel="noopener">Deenapkofficial@gmail.com</a>
+      <p>For any issue, question or suggestion, contact us on email.</p>
+    </div>
+
+
+    <div class="footer-col footer-badges-col">
+      <h4>Get The App</h4>
+      <div class="footer-badges">
+      <a href="https://apps.apple.com/us/app/islam360-quran-hadith-qibla/id1006098149" target="_blank" rel="noopener"><img src="Assets/icons/app-store-badge.svg" alt="Download on the App Store"></a>
+      <a href="https://play.google.com/store/apps/details?id=com.islam360" target="_blank" rel="noopener"><img src="Assets/icons/google-play-badge.png" alt="Get it on Google Play"></a>
+      </div>
+    </div>
+
+
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 DeenAPK - All Rights Reserved. DeenAPK is an independent guide. Islam360 is a trademark of its respective owner.
+
+  </div>
+</footer>
+
+
+
+<script>
+
+
+let slides = document.querySelectorAll('.slide');
+let current = 0;
+setInterval(function(){
+  slides[current].classList.remove('active');
+  current = (current + 1) % slides.length;
+  slides[current].classList.add('active');
+}, 3000);
+
+
+
+document.querySelectorAll('.faq-question').forEach(function(q){
+  q.addEventListener('click', function(){
+    this.parentElement.classList.toggle('open');
+  });
+});
+
+
+</script>
+</body>
+</html>
