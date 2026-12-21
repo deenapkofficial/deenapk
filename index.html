@@ -191,6 +191,23 @@ nav a{color:#1A2E1A;text-decoration:none}
 }
 
 
+.lg-section{max-width:1100px;margin:0 auto;padding:48px 20px}
+.lg-title{text-align:center;color:#1A2E1A;margin:0 0 8px}
+.lg-sub{text-align:center;color:#44554d;margin:0 0 28px}
+.lg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.lg-card{background:#ffffff;border:1px solid #C9A227;border-radius:16px;overflow:hidden}
+.lg-card img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover}
+.lg-body{padding:16px}
+.lg-date{color:#1A2E1A;font-size:13px;font-weight:700;margin:0 0 6px}
+.lg-body h3{color:#0b3d2e;font-size:18px;line-height:1.35;margin:0 0 8px}
+.lg-body p{color:#44554d;font-size:14px;line-height:1.55;margin:0 0 12px}
+.lg-body a{color:#1A2E1A;font-weight:700;text-decoration:none}
+.lg-more{text-align:center;margin-top:28px;padding-bottom:34px}
+.lg-more a{display:inline-flex;align-items:center;justify-content:center;min-width:190px;padding:12px 30px;border-radius:999px;background:#1A2E1A;color:#fff;border:1px solid #C9A227;text-decoration:none;font-size:17px;font-weight:800;box-shadow:0 0 0 #0A1A0A;transition:all .2s ease;position:relative}
+.lg-more a:hover{transform:translateY(-3px);box-shadow:0 0px 0 #0A1A0A,0 24px 36px rgba(0,0,0,.1),0 3px 1px rgba(0,0,0,.14)}
+.lg-more a:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.20),0 6px 12px rgba(0,0,0,.20)}
+.lg-more a::after{content:"";position:absolute;left:50%;bottom:-18px;transform:translateX(-50%);width:75%;height:10px;background:radial-gradient(ellipse at center,rgba(0,0,0,.35) 0%,rgba(0,0,0,.15) 40%,transparent 70%);border-radius:50%;filter:blur(1px);transition:all .2s ease;pointer-events:none}
+.lg-more a:active::after{transform:translateX(-50%) translateY(-3px) scale(1.15,1.3)}
 
 </style>
 </head>
@@ -363,7 +380,7 @@ nav a{color:#1A2E1A;text-decoration:none}
 
   <div class="faq-item">
     <div class="faq-question">Is Islam360 App Free? <span>+</span></div>
-    <div class="faq-answer">Yes, Islam360 is free to download and use. Basic features are free. Optional Premium packages - Monthly, Yearly and Lifetime - are available to remove ads.</div>
+    <div class="faq-answer">Yes, Islam360 is free to download and use with ads. Optional Premium plans, including monthly, semi annual, annual and 3 year plans, are available for an ad free experience. Plans and prices can change, so check the current offer inside the app before you subscribe.</div> 
   </div>
 
   <div class="faq-item">
@@ -378,7 +395,7 @@ nav a{color:#1A2E1A;text-decoration:none}
 
   <div class="faq-item">
     <div class="faq-question">Does Islam360 Work Offline? <span>+</span></div>
-    <div class="faq-answer">Yes, after downloading content once, you can read Quran, Hadith and Duas offline. Prayer Times and Qibla need internet / location for accuracy.</div>
+    <div class="faq-answer">Many reading features can work offline after the content is downloaded inside the app. Prayer Times and Qibla work best when location is allowed, so the app can use your correct place.</div>
   </div>
 
   <div class="faq-item">
@@ -386,6 +403,59 @@ nav a{color:#1A2E1A;text-decoration:none}
     <div class="faq-answer">Yes, Quran translations and tafsir are available in English, Urdu, Hindi and Roman Urdu. App interface is available in English and Urdu.</div>
   </div>
 
+</section>
+
+
+
+<section class="lg-section">
+  <h2 class="lg-title">Latest Islam360 Guides</h2>
+  <p class="lg-sub">Simple step by step guides to learn Islam360 App features.</p>
+
+  <div class="lg-grid">
+    <article class="lg-card">
+      <img src="Assets/Images/blog-islam360-vs-muslim-pro-1-main.png" alt="Islam360 vs Muslim Pro comparison for Quran, Hadith, Prayer Times and Qaida" width="1200" height="630" loading="lazy" decoding="async">
+      <div class="lg-body">
+        <p class="lg-date">December 20, 2026</p>
+        <h3>Islam360 vs Muslim Pro: Which Islamic App Is Better?</h3>
+        <p>Quran, Hadith, Prayer Times, Qaida and Premium compared in simple words.</p>
+        <a href="blog-islam360-vs-muslim-pro.html">Read Guide</a>
+      </div>
+    </article>
+
+    <article class="lg-card">
+      <img src="Assets/Images/blog-allah-names-1.png" alt="99 Names of Allah guide in Islam360 App" width="1200" height="630" loading="lazy" decoding="async">
+      <div class="lg-body">
+        <p class="lg-date">December 18, 2026</p>
+        <h3>How To Read 99 Names of Allah in Islam360 App?</h3>
+        <p>Read and listen to the 99 Names of Allah with meaning inside Islam360.</p>
+        <a href="blog-allah-names.html">Read Guide</a>
+      </div>
+    </article>
+
+    <article class="lg-card">
+      <img src="Assets/Images/blog-qaida-1.png" alt="Learn Qaida lessons in Islam360 App" width="1200" height="630" loading="lazy" decoding="async">
+      <div class="lg-body">
+        <p class="lg-date">December 16, 2026</p>
+        <h3>How To Learn Qaida in Islam360 App?</h3>
+        <p>Start Qaida lessons with audio for beginners and children.</p>
+        <a href="blog-qaida.html">Read Guide</a>
+      </div>
+    </article>
+
+    <article class="lg-card">
+      <img src="Assets/Images/blog-tasbeeh-1.png" alt="Tasbeeh counter guide in Islam360 App" width="1200" height="630" loading="lazy" decoding="async">
+      <div class="lg-body">
+        <p class="lg-date">December 14, 2026</p>
+        <h3>How To Use Tasbeeh Counter in Islam360 App?</h3>
+        <p>Count your daily Dhikr with the digital Tasbeeh counter in Islam360.</p>
+        <a href="blog-tasbeeh.html">Read Guide</a>
+      </div>
+    </article>
+  </div>
+
+  <div class="lg-more">
+    <a href="blog.html">View All Guides</a>
+  </div>
 </section>
 
 
