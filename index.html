@@ -278,11 +278,15 @@ nav a{color:#1A2E1A;text-decoration:none}
 .tool-section{background:#FFF8E7;padding:50px 20px;text-align:center}
 .tool-section h2{color:#1A2E1A;margin-bottom:10px;font-family:'Playfair Display',serif}
 .tool-section>p{color:#333;line-height:1.7;max-width:700px;margin:0 auto 26px auto}
-.tool-card{background:#fff;border:2px solid #E3D9B8;border-radius:20px;padding:30px 24px;max-width:520px;margin:0 auto}
+.tool-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:920px;margin:0 auto}
+.tool-card{background:#fff;border:2px solid #E3D9B8;border-radius:20px;padding:30px 24px;text-align:center}
 .tool-card h3{color:#1A2E1A;margin-bottom:10px;font-size:24px;font-family:'Playfair Display',serif}
 .tool-card p{color:#333;line-height:1.7;margin-bottom:20px}
 .tool-btn{display:inline-block;background:#1A2E1A;color:#fff;text-decoration:none;font-weight:700;padding:14px 28px;border-radius:12px}
 .tool-btn:hover{background:#C9A227;color:#1A2E1A}
+@media (max-width:700px){
+  .tool-grid{grid-template-columns:1fr}
+}
 
 </style>
 </head>
@@ -457,13 +461,21 @@ nav a{color:#1A2E1A;text-decoration:none}
 <section class="tool-section">
 <h2>Islamic Tools</h2>
 <p>Use free Islamic tools on DeenAPK. Check daily prayer times, monthly timetable, Hijri date and Qibla direction for your city in Pakistan.</p>
-<div class="tool-card">
+<div class="tool-grid">
+
+  <div class="tool-card">
 <h3>Prayer Times in Multan</h3>
 <p>Check today's Fajr, Dhuhr, Asr, Maghrib and Isha times in Multan with monthly timetable, Hijri date and Qibla direction.</p>
 <a class="tool-btn" href="prayer-times-in-multan.html">Check Prayer Times</a>
 </div>
-</section>
 
+<div class="tool-card">
+<h3>Prayer Times in Faisalabad</h3>
+<p>Check today's Fajr, Dhuhr, Asr, Maghrib and Isha times in Faisalabad with monthly timetable, Hijri date and Qibla direction.</p>
+<a class="tool-btn" href="prayer-times-in-faisalabad.html">Check Prayer Times</a>
+</div>
+</div>
+</section>
 
 <section class="faq" id="faq">
   <h2 class="faq-title">Frequently Asked Questions</h2>
