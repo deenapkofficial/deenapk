@@ -1,6 +1,6 @@
 # DeenAPK
 
-> DeenAPK is an independent guide to download Islam360 App and check Islamic tools like prayer times in Multan, Pakistan. Free download for Android and iPhone from Play Store and App Store.
+> DeenAPK provides free Islamic tools for Pakistan, including prayer times in Multan, Faisalabad, Quetta and Peshawar with monthly timetable, Hijri date and Qibla direction, plus independent Islam360 app guides for Android and iPhone.
 
 ## Key Pages
 
@@ -17,6 +17,7 @@
 - [Prayer Times in Multan Today | Namaz Timings](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-multan.html)
 - [Prayer Times in Faisalabad Today | Namaz Timings](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-faisalabad.html)
 - [Prayer Times in Quetta Today | Namaz Timings](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-quetta.html)
+- [Prayer Times in Peshawar Today | Namaz Timings](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-peshawar.html)
 
 - [How To Find Qibla Direction in Islam360 App? Compass, City & Calibration](https://deenapk.deenapkofficial.workers.dev/blog-qibla.html)
 - [How To Read Daily Dua in Islam360 App? Categories & Translation](https://deenapk.deenapkofficial.workers.dev/blog-dua.html)
@@ -32,4 +33,4 @@
 
 ## About
 
-DeenAPK is an independent guide, not the official website of Islam360. Official app should always be checked on Play Store and App Store. Guides are based on official store listing information.
+DeenAPK is an independent website, not the official website of Islam360. It provides free Islamic tools for Pakistan, including prayer times in Multan, Faisalabad, Quetta and Peshawar, and simple Islam360 app guides for Android and iPhone. Prayer times are calculated with the University of Islamic Sciences, Karachi method, with Hanafi Asr, and checked against IslamicFinder and Hamariweb. For Jamaat time, follow your local mosque announcement. The official Islam360 app should always be checked on Play Store and App Store.
