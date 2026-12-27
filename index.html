@@ -278,15 +278,19 @@ nav a{color:#1A2E1A;text-decoration:none}
 .tool-section{background:#FFF8E7;padding:50px 20px;text-align:center}
 .tool-section h2{color:#1A2E1A;margin-bottom:10px;font-family:'Playfair Display',serif}
 .tool-section>p{color:#333;line-height:1.7;max-width:700px;margin:0 auto 26px auto}
-.tool-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:920px;margin:0 auto}
-.tool-card{background:#fff;border:2px solid #E3D9B8;border-radius:20px;padding:30px 24px;text-align:center}
+.tool-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1100px;margin:0 auto}
+.tool-card{background:#fff;border:2px solid #E3D9B8;border-radius:20px;padding:30px 24px;text-align:center;display:flex;flex-direction:column;align-items:center}
 .tool-card h3{color:#1A2E1A;margin-bottom:10px;font-size:24px;font-family:'Playfair Display',serif}
 .tool-card p{color:#333;line-height:1.7;margin-bottom:20px}
-.tool-btn{display:inline-block;background:#1A2E1A;color:#fff;text-decoration:none;font-weight:800;padding:14px 28px;border-radius:14px;border:1px solid #C9A227;box-shadow:0 0 0 #0A1A0A;transition:all .2s ease;position:relative}
+.tool-btn{display:inline-block;background:#1A2E1A;color:#fff;text-decoration:none;font-weight:800;padding:14px 28px;border-radius:14px;border:1px solid #C9A227;box-shadow:0 0 0 #0A1A0A;transition:all .2s ease;position:relative;margin-top:auto}
 .tool-btn:hover{transform:translateY(-3px);box-shadow:0 0 0 #0A1A0A,0 24px 36px rgba(0,0,0,.1),0 3px 1px rgba(0,0,0,.14)}
 .tool-btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.20),0 6px 12px rgba(0,0,0,.20)}
 .tool-btn::after{content:"";position:absolute;left:50%;bottom:-18px;transform:translateX(-50%);width:75%;height:10px;background:radial-gradient(ellipse at center,rgba(0,0,0,.35) 0%,rgba(0,0,0,.15) 40%,transparent 70%);border-radius:50%;filter:blur(1px);transition:all .2s ease;pointer-events:none}
 .tool-btn:active::after{transform:translateX(-50%) translateY(-3px) scale(1.15,1.3)}
+
+@media (max-width:900px){
+  .tool-grid{grid-template-columns:repeat(2,1fr)}
+}
 @media (max-width:700px){
   .tool-grid{grid-template-columns:1fr}
 }
@@ -306,7 +310,7 @@ nav a{color:#1A2E1A;text-decoration:none}
     <a href="#features" onclick="document.getElementById('nav').classList.remove('show')">Features</a>
     <a href="#faq" onclick="document.getElementById('nav').classList.remove('show')">FAQ</a>
     <a href="blog.html" onclick="document.getElementById('nav').classList.remove('show')">Guides</a>
-    <a href="#tools" onclick="document.getElementById('nav').classList.remove('show')">Islamic Tools</a>
+    <a href="prayer-times-in-pakistan.html" onclick="document.getElementById('nav').classList.remove('show')">Prayer Times</a>
     <a href="#contact" onclick="document.getElementById('nav').classList.remove('show')">Contact</a></nav>
   
 </header>
@@ -322,7 +326,7 @@ nav a{color:#1A2E1A;text-decoration:none}
     </div>
     <p class="hero-note">Free Download • Ads Supported • Premium Available</p>
     <p class="hero-note2">Huawei users: Download via official Islam360 website - <a href="https://theislam360.com/features" target="_blank" rel="noopener">theislam360.com</a></p>
-    <p class="hero-note">Looking for namaz timings? Check <a href="prayer-times-in-multan.html">Prayer Times in Multan</a>, <a href="prayer-times-in-faisalabad.html">Faisalabad</a>, <a href="prayer-times-in-quetta.html">Quetta</a> and <a href="prayer-times-in-peshawar.html">Peshawar</a>.</p>  
+    <p class="hero-note">Looking for namaz timings? Check <a href="prayer-times-in-pakistan.html">Prayer Times in Pakistan</a>.</p>
   </div>
 
 <div class="hero-right">
@@ -492,6 +496,18 @@ nav a{color:#1A2E1A;text-decoration:none}
 <a class="tool-btn" href="prayer-times-in-peshawar.html">Check Peshawar Times</a>
 </div>
 
+<div class="tool-card">
+<h3>Prayer Times in Rawalpindi</h3>
+<p>Check today's Fajr, Dhuhr, Asr, Maghrib and Isha times in Rawalpindi with monthly timetable, Hijri date and Qibla direction.</p>
+<a class="tool-btn" href="prayer-times-in-rawalpindi.html">Check Rawalpindi Times</a>
+</div>
+
+<div class="tool-card">
+<h3>Prayer Times in Pakistan</h3>
+<p>Choose your city and check today's Fajr, Dhuhr, Asr, Maghrib and Isha times with monthly timetable, Hijri date and Qibla direction.</p>
+<a class="tool-btn" href="prayer-times-in-pakistan.html">View All Cities</a>
+</div>
+
 </div>
 </section>
 
@@ -588,7 +604,7 @@ nav a{color:#1A2E1A;text-decoration:none}
 
     <div class="footer-col">
       <a href="/" style="text-decoration: none; color: inherit; display: flex; align-items: center;"><div class="footer-logo"><img src="Assets/logo/kaaba-logo.png" alt="DeenAPK" width="38" height="38" style="width: 38px; height: 38px; display: block;"> <b>DeenAPK</b></div></a>
-      <p>Free Islamic tools for Pakistan. Check prayer times in Multan, Faisalabad, Quetta and Peshawar, and read simple Islam360 app guides for Android and iPhone.</p>
+      <p>Free Islamic tools for Pakistan. Check prayer times by city, and read simple Islam360 app guides for Android and iPhone.</p>
     </div>
 
     <div class="footer-col">
@@ -604,7 +620,7 @@ nav a{color:#1A2E1A;text-decoration:none}
       <a href="about.html">About Us</a>
       <a href="disclaimer.html">Disclaimer</a>
       <a href="blog.html">Guides</a>
-      <a href="#tools" onclick="document.getElementById('nav').classList.remove('show')">Islamic Tools</a>
+      <a href="prayer-times-in-pakistan.html" onclick="document.getElementById('nav').classList.remove('show')">Prayer Times</a>
     </div>
 
     <div class="footer-col">
