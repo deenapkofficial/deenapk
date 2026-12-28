@@ -1,6 +1,6 @@
 # DeenAPK
 
-> DeenAPK is an independent guide to download Islam360 App and check daily prayer times in cities across Pakistan, with monthly timetable, Hijri date and Qibla direction. Free download for Android and iPhone from Play Store and App Store.
+> DeenAPK is an independent guide for prayer times by city in Pakistan and simple Islam360 app guides for Android and iPhone. Check Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha namaz timings with monthly timetable, Hijri date and Qibla direction.
 
 ## Key Pages
 
@@ -24,15 +24,16 @@
 - [About Us](https://deenapk.deenapkofficial.workers.dev/about.html)
 - [Disclaimer](https://deenapk.deenapkofficial.workers.dev/disclaimer.html)
 
-## Prayer Times
+## Prayer Times by City
 
-- [Prayer Times in Pakistan](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-pakistan.html): Choose your city in Pakistan and check daily namaz timings with monthly timetable, Hijri date and Qibla direction.
-- [Prayer Times in Multan Today](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-multan.html): Daily namaz timings in Multan with monthly timetable, Hijri date and Qibla direction.
-- [Prayer Times in Faisalabad Today](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-faisalabad.html): Daily namaz timings in Faisalabad with monthly timetable, Hijri date and Qibla direction.
-- [Prayer Times in Quetta Today](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-quetta.html): Daily namaz timings in Quetta with monthly timetable, Hijri date and Qibla direction.
-- [Prayer Times in Peshawar Today](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-peshawar.html): Daily namaz timings in Peshawar with monthly timetable, Hijri date and Qibla direction.
-- [Prayer Times in Rawalpindi Today](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-rawalpindi.html): Daily namaz timings in Rawalpindi with monthly timetable, Hijri date and Qibla direction.
+- [Prayer Times in Pakistan Today](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-pakistan.html)
+- [Prayer Times in Faisalabad Today](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-faisalabad.html)
+- [Prayer Times in Karachi Today](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-karachi.html)
+- [Prayer Times in Multan Today](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-multan.html)
+- [Prayer Times in Peshawar Today](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-peshawar.html)
+- [Prayer Times in Quetta Today](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-quetta.html)
+- [Prayer Times in Rawalpindi Today](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-rawalpindi.html)
 
 ## About
 
-DeenAPK is an independent guide, not the official website of Islam360. Official app should always be checked on Play Store and App Store. Guides are based on official store listing information. Prayer times pages are calculated for each city in Pakistan. For Jamaat time, follow your local mosque.
+DeenAPK is an independent guide, not the official website of Islam360. Prayer times are calculated for each city listed above. For Jamaat time and Hijri date announcement, please follow your local mosque and official announcement. Official app should always be checked on Play Store and App Store. Guides are based on official store listing information.
