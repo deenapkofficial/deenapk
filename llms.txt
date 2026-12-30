@@ -28,6 +28,7 @@
 
 - [Prayer Times in Pakistan Today](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-pakistan.html)
 - [Prayer Times in Faisalabad Today](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-faisalabad.html)
+- [Prayer Times in Islamabad Today](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-islamabad.html)
 - [Prayer Times in Karachi Today](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-karachi.html)
 - [Prayer Times in Lahore Today](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-lahore.html)
 - [Prayer Times in Multan Today](https://deenapk.deenapkofficial.workers.dev/prayer-times-in-multan.html)
